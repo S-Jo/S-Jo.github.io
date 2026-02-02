@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Szkoła Językowa Orion – Niemiecki intensywnie | Kosakowo</title>
+  <meta name="description" content="Intensywna nauka języka niemieckiego w małych grupach – Pierwoszyno i Suchy Dwór. Dla młodzieży i dorosłych."/>
+  
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.7;
+      color: #222;
+      background: #ffffff; /* białe tło */
+    }
+
+    /* Nawigacja */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: #000000;
+      color: white;
+      z-index: 1000;
+      box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+      border-bottom: 4px solid #ff0000;
+    }
+
+    .nav-container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.9rem;
+      font-weight: bold;
+      color: #ffd700;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      margin: 0 1.2rem;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: #ff0000;
+    }
+
+    .btn-primary {
+      background: #ff0000;
+      color: white;
+      padding: 0.9rem 1.8rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      border: 2px solid #ffd700;
+      transition: all 0.3s;
+    }
+
+    .btn-primary:hover {
+      background: #cc0000;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(255,0,0,0.3);
+    }
+
+    section {
+      padding: 6rem 2rem;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.80), rgba(0,0,0,0.70)), url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&q=80&w=2070');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 14rem 2rem 10rem;
+      border-bottom: 5px solid #ff0000;
+    }
+
+    h1 {
+      font-size: 3.6rem;
+      margin-bottom: 1.5rem;
+      text-shadow: 0 3px 10px rgba(0,0,0,0.7);
+    }
+
+    h2 {
+      font-size: 2.8rem;
+      color: #ff0000;
+      margin-bottom: 2rem;
+      text-align: center;
+      font-weight: bold;
+    }
+
+    .highlight {
+      color: #ffd700;
+      font-weight: bold;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2.5rem;
+      margin: 4rem 0;
+    }
+
+    .feature-card {
+      background: #f8f8f8;
+      padding: 2.5rem 2rem;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+      border-left: 5px solid #ff0000;
+      transition: all 0.3s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 30px rgba(255,0,0,0.15);
+    }
+
+    .price-box {
+      background: linear-gradient(135deg, #ff0000, #cc0000);
+      color: white;
+      padding: 3rem 2rem;
+      border-radius: 15px;
+      text-align: center;
+      margin: 3rem auto;
+      max-width: 550px;
+      box-shadow: 0 10px 30px rgba(255,0,0,0.3);
+    }
+
+    .price-big {
+      font-size: 4rem;
+      font-weight: bold;
+      color: #ffd700;
+      margin: 1rem 0;
+      text-shadow: 0 2px 5px rgba(0,0,0,0.4);
+    }
+
+    .locations-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 3rem;
+      margin-top: 4rem;
+    }
+
+    .map-container {
+      height: 350px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+      border: 3px solid #ff0000;
+    }
+
+    footer {
+      background: #000000;
+      color: #ffd700;
+      text-align: center;
+      padding: 3rem 1rem;
+      border-top: 5px solid #ff0000;
+    }
+
+    .contact-form {
+      max-width: 700px;
+      margin: 4rem auto;
+      background: #f9f9f9;
+      padding: 3rem;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      border: 2px solid #ff0000;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 1rem;
+      margin: 0.8rem 0;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      transition: border 0.3s;
+    }
+
+    input:focus, textarea:focus {
+      border-color: #ff0000;
+      outline: none;
+      box-shadow: 0 0 10px rgba(255,0,0,0.2);
+    }
+
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      h1 { font-size: 2.8rem; }
+      .hero { padding: 12rem 1.5rem 8rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="nav-container">
+      <div class="logo">Orion</div>
+      <div class="nav-links">
+        <a href="#oferta">Oferta</a>
+        <a href="#cennik">Cennik</a>
+        <a href="#lokalizacje">Lokalizacje</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+      <a href="#kontakt" class="btn-primary">Zapisz się</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <h1>Intensywna nauka <span class="highlight">niemieckiego</span><br>w Orion</h1>
+    <p style="font-size:1.5rem; max-width:800px; margin:2rem auto;">
+      Małe grupy • Doświadczeni lektorzy pod patronatem Goethego<br>
+      Pierwoszyno i Suchy Dwór – gmina Kosakowo
+    </p>
+    <a href="#kontakt" class="btn-primary" style="font-size:1.4rem; padding:1.2rem 2.8rem; margin-top:1.5rem;">
+      Chcę się zapisać →
+    </a>
+  </section>
+
+  <section id="o-nas">
+    <h2>Dlaczego Orion?</h2>
+    <div class="features">
+      <div class="feature-card">
+        <h3>Małe grupy</h3>
+        <p>Maksymalnie <strong>10 osób</strong> – każdy dużo mówi i ćwiczy</p>
+      </div>
+      <div class="feature-card">
+        <h3>90 godzin w roku</h3>
+        <p>Zajęcia <strong>2 razy w tygodniu</strong> po 1,5 h (2 godziny lekcyjne)</p>
+      </div>
+      <div class="feature-card">
+        <h3>Dla młodzieży i dorosłych</h3>
+        <p>Intensywna, skuteczna metoda pod patronatem Instytutu Goethego</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="oferta" style="background: #f8f8f8; padding-bottom: 7rem;">
+    <h2 style="color: #ff0000; font-size: 3rem;">NASZA OFERTA</h2>
+    <p style="text-align: center; font-size: 1.5rem; max-width: 900px; margin: 2rem auto; color: #333; font-weight: 600;">
+      Kurs intensywny języka niemieckiego – rok szkolny 2026/2027
+    </p>
+    <div style="text-align: center; font-size: 1.3rem; max-width: 850px; margin: 0 auto; line-height: 2.2;">
+      <p style="color: #ff0000; font-weight: bold;">• Start: połowa września 2026</p>
+      <p style="color: #ff0000; font-weight: bold;">• Zakończenie: koniec maja 2027</p>
+      <p>• <strong>90 godzin lekcyjnych</strong> w roku szkolnym</p>
+      <p>• Zajęcia <strong>dwa razy w tygodniu</strong> po <strong>1,5 godziny</strong></p>
+      <p>• Grupy <strong>6–10 osobowe</strong></p>
+      <p>• Poziomy: <strong>A1 – C1</strong> (w zależności od naboru)</p>
+    </div>
+    <div style="text-align: center; margin-top: 3.5rem;">
+      <a href="#kontakt" class="btn-primary" style="font-size:1.5rem; padding:1.3rem 3rem;">
+        Zapisz się już teraz →
+      </a>
+    </div>
+  </section>
+
+  <section id="cennik">
+    <h2>Cennik</h2>
+    <div class="price-box">
+      <h3 style="font-size:1.8rem; margin-bottom:0.5rem;">Płatność za cały rok</h3>
+      <div class="price-big">2800 zł</div>
+      <p style="font-size:1.5rem; margin:1.5rem 0;">lub</p>
+      <h3 style="font-size:1.8rem;">w 8 ratach po</h3>
+      <div class="price-big">350 zł / mc</div>
+    </div>
+    <p style="text-align:center; font-size:1.2rem; max-width:700px; margin:2rem auto;">
+      Cena zawiera wszystkie materiały dydaktyczne • Brak ukrytych opłat
+    </p>
+  </section>
+
+  <section id="lokalizacje">
+    <h2>Gdzie odbywają się zajęcia?</h2>
+    <div class="locations-grid">
+      <div>
+        <h3>Pierwoszyno</h3>
+        <p><strong>Kosakowskie Centrum Kultury</strong><br>ul. Kaszubska 11</p>
+        <div class="map-container">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2325.843!2d18.45028!3d54.79139!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46fd749b0b0b0b0b%3A0x1234567890abcdef!2sKaszubska%2011%2C%20Pierwoszyno!5e0!3m2!1spl!2spl!4v1739999999999" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+      <div>
+        <h3>Suchy Dwór</h3>
+        <p><strong>Świetlica wiejska</strong><br>Suchy Dwór, gmina Kosakowo</p>
+        <div class="map-container">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2325.12!2d18.483!3d54.812!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46fd74a000000001%3A0xabcdef1234567890!2sSuchy%20Dw%C3%B3r!5e0!3m2!1spl!2spl!4v1739999999999" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="faq" style="background:#fff5f5; padding:4rem 2rem;">
+  <h2 style="color:#ff0000;">Najczęściej zadawane pytania</h2>
+  <div style="max-width:800px; margin:2rem auto;">
+    <details style="margin-bottom:1rem; border-bottom:1px solid #ddd; padding-bottom:1rem;">
+      <summary style="font-weight:bold; cursor:pointer; color:#222;">Czy muszę mieć już jakąś wiedzę z niemieckiego?</summary>
+      <p style="margin-top:0.8rem;">Nie – prowadzimy grupy od poziomu A1 do C1.</p>
+    </details>
+    <details style="margin-bottom:1rem; border-bottom:1px solid #ddd; padding-bottom:1rem;">
+      <summary style="font-weight:bold; cursor:pointer; color:#222;">Ile osób jest w grupie?</summary>
+      <p style="margin-top:0.8rem;">Maksymalnie 10 osób, najczęściej 6–8.</p>
+    </details>
+    <details style="margin-bottom:1rem; border-bottom:1px solid #ddd; padding-bottom:1rem;">
+      <summary style="font-weight:bold; cursor:pointer; color:#222;">Czy są jakieś dodatkowe opłaty?</summary>
+      <p style="margin-top:0.8rem;">Nie – cena 2800 zł zawiera wszystkie materiały.</p>
+    </details>
+        <details style="margin-bottom:1rem; border-bottom:1px solid #ddd; padding-bottom:1rem;">
+      <summary style="font-weight:bold; cursor:pointer; color:#222;">Kiedy zaczynają się zajęcia?</summary>
+      <p style="margin-top:0.8rem;">Zajęcia rozpoczynają się we wrześniu 2026, po najbliższych wakacjach.</p>
+    </details>
+
+  </div>
+</section>
+
+  <section id="kontakt">
+    <h2>Skontaktuj się z nami</h2>
+    <div class="contact-form">
+      <form action="https://formsubmit.co/orion-kosakowo@proton.me" method="POST">
+        <input type="text" name="name" placeholder="Imię i nazwisko" required>
+        <input type="tel" name="phone" placeholder="Telefon">
+        <input type="email" name="email" placeholder="E-mail" required>
+        <textarea name="message" rows="6" placeholder="Twoja wiadomość / na jaki poziom chciał(a)byś się zapisać..." required></textarea>
+        <button type="submit" class="btn-primary" style="width:100%; padding:1.3rem; font-size:1.3rem;">
+          Wyślij zgłoszenie
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p style="font-size:1.1rem;">© 2026 Szkoła Językowa Orion | gmina Kosakowo</p>
+    <p style="margin-top:1rem; color:#ccc;">e-mail: orion-kosakowo@proton.me</p>
+  </footer>
+
+</body>
+</html>
